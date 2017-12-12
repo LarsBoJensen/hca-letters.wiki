@@ -7,7 +7,7 @@ HCA = Hans Christian Andersen (* 2 April 1805 in Odense, Denmark; † 4 August 1
 
 Andersen is worldwide known and beloved as the author of fairy tales like The Little Mermaid, The Snow Queen and The Ugly Duckling. In his time, he was also recognized as a writer of novels, poems, drama and travelogues. He traveled a lot and had many connections all over Europe.
 
-Hans Christian Andersen is one of the worldwide best known men of his day in the sense that he left behind an unusual lot of biographical sources of knowledge: In the first place three autobiographies, ten volumes of diaries and thousands of letters. This project is about the letters.
+Hans Christian Andersen is one of the worldwide best known men of his day in the sense that he left behind an unusual lot of biographical sources of knowledge: In the first place three autobiographies, ten volumes of diaries, and thousands of letters. This project is about the letters.
 
 ## App Ambition
 
@@ -29,6 +29,8 @@ Features in paragraphs are in bold. Features in lists are not emphasized.
 
 As mentioned above, the HCA Letters app aims to be a [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) (see also [Google's page on the subject](https://developers.google.com/web/progressive-web-apps/)), i.e. a website that **can be installed** and has other app-like features.
 
+The HCALetter app must enable the user to **navigate through the letters** from, to and/or about Hans Christian Andersen, and to achieve information about the letters; mainly sender(s), receiver(s), date, source (mostly a book or a collection), and notes about the letter.
+
 ### Necessary Features
 
 Necessary features are features, without which the demands listed as defining features cannot be met. In other words, without these features, there will be no HCALetters app. Many becessary features are implied by the short description of the defining features, but not mentioned there.
@@ -39,10 +41,14 @@ Necessary features are features, without which the demands listed as defining fe
 
 - Offline-first: The app should be build [offline-first](http://offlinefirst.org/), so that it can be accessed offline and deliver an in-app user experience instead of just being unavailable like an ordinary website when you are offline.
 
-- - SSL / secure connection. In order to offer the app as something, lay people (including most of the scholars who might like to use this thing) can use without getting the source code and run it on their own computer, it must be served online, and that must be via HTTPS, otherwise the service worker cannot be installed. That is a very reasonable, built-in security rule of the browsers that support service workers. You shouldn't install anything you see.
+- SSL / secure connection. In order to offer the app as something, lay people (including most of the scholars who might like to use this thing) can use without getting the source code and run it on their own computer, it must be served online, and that must be via HTTPS, otherwise the service worker cannot be installed. That is a very reasonable, built-in security rule of the browsers that support service workers. You should not install anything you see.
+
+- The app must offer the possibility to become lists of letters to, from, or to and from any person in the list of senders and receivers.
 
 ### Nice to Have Features 
 
 - Push notifications: I want to enable push notifications so that users may be alerted when a letter is added to the database, without the need to sign up for an e-mail newsletter or even having to visit or reload the website/open the app.
+
+- Multilinguality. It would be nice to add a language selector and enable the user to select his preferred UI language.
 
 <a name="fn1">1)</a> Representational State Transfer [↩](#fnref1)
