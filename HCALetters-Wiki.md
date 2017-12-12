@@ -1,7 +1,4 @@
-By Lars Bo Jensen, Dec 12, 2017.  
-State: sketch, initial ideas.
-
-# HCA Letters
+## Background. What's it about?
 
 HCA = Hans Christian Andersen (* 2 April 1805 in Odense, Denmark; † 4 August 1875 in Kopenhagen).
 
