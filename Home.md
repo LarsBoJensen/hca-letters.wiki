@@ -1,2 +1,31 @@
 Welcome to the HCALetters wiki!
 
+By Lars Bo Jensen, Dec 12, 2017.  
+State: sketch, initial ideas.
+
+# HCA Letters
+
+HCA = Hans Christian Andersen (* 2 April 1805 in Odense, Denmark; † 4 August 1875 in Kopenhagen).
+ 
+ Andersen is worldwide known and beloved as the author of fairy tales like The Little Mermaid, The Snow Queen and The Ugly Duckling. In his time, he was also recognized as a writer of novels, poems, drama and travelogues. He traveled a lot and had many connections all over Europe.
+ 
+ Hans Christian Andersen is one of the worldwide best known men of his day in the sense that he left behind an unusual lot of biographical sources of knowledge: In the first place three autobiographies, ten volumes of diaries and thousands of letters. This project is about the letters.
+ 
+ ## App Ambition
+ 
+ The ambition of this project is to become a progressive web app serving the letters of Hans Christian Andersen in a user friendly and fast way. The features are listed below.
+ 
+ The data source of the app is the REST[^1] web service at [andersen.sdu.dk/service/](http://andersen.sdu.dk/service/index_e.html). The service is a freelance project I build for the city museums of Odense, Denmark, in 2013. Its purpose is to make a migration of parts of the database of the Hans Christian Andersen Research Center possible without the need of a content freeze. The web service is focused on knowledge collections / data that are updated and extended very frequently without any end in sight: At the core [the letters](http://andersen.sdu.dk/brevbase/) (UI unfortunately only in Danish, although there are many [English letters](http://andersen.sdu.dk/brevbase/oversigt.html?brevsort=Dato&sortorder=asc&sprog=eng&start=0&limit=500)), and two other data bundles that are closely connected with the letters: [Books](http://andersen.sdu.dk/forskning/bib/), and [people](http://andersen.sdu.dk/brevbase/person.html). Both of these resources are until now (December 2017) also only available on Danish web pages.
+ 
+ ## Language and UI
+ 
+ It may seem bad to you that the university has been serving Danish-only websites for many years. Keep in mind, though, that resources were limited, and that it is a dattabase and website mainly for research and researchers. If you have that kind of interest in Hans Christian Andersen, the chances are that you master Danish, at least to some degree.
+ 
+ This app aims to offer an English UI in the first place, then Danish and/or other languages.
+ 
+ ## Features
+ 
+ As mentioned above, the HCA Letters app aims to be a progressive web app, i.e. a website that *can be installed* and *accessed offline*. Also, I want to enable push notifications, so that users may be alerted when a letter is added to the database, without the need to sign up for an e-mail newsletter or even having to visit the website/open the app.
+ 
+ 
+ [^1]: Representational State Transfer
