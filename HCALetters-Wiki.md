@@ -33,7 +33,7 @@ The HCALetter app must enable the user to **navigate through the letters** from,
 
 ### Necessary Features
 
-Necessary features are features, without which the demands listed as defining features cannot be met. In other words, without these features, there will be no HCALetters app. Many becessary features are implied by the short description of the defining features, but not mentioned there.
+Necessary features are features, without which the demands listed as defining features cannot be met. In other words, without these features there will be no HCALetters app. Many necessary features are implied by the short description of the defining features, but not mentioned there.
 
 - A [service worker](https://developers.google.com/web/fundamentals/primers/service-workers/)
 
@@ -56,5 +56,11 @@ Necessary features are features, without which the demands listed as defining fe
 - Multilinguality. It would be nice to add a language selector and enable the user to select his preferred UI language.
 
 - The ability to save and access favourite letters and/or lists (queries) in the app.
+
+## Tech
+
+I would like to build the app in at least two versions (for fun and for practice): One based on [React](https://reactjs.org/), and one based on [web components](https://www.webcomponents.org/) and [Polymer](https://www.polymer-project.org/), the latter version maybe using [material design](https://material.io/).
+
+----------------------
 
 <a name="fn1">1)</a> Representational State Transfer [↩](#fnref1)
