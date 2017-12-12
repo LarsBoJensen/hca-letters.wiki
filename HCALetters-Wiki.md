@@ -43,12 +43,18 @@ Necessary features are features, without which the demands listed as defining fe
 
 - SSL / secure connection. In order to offer the app as something, lay people (including most of the scholars who might like to use this thing) can use without getting the source code and run it on their own computer, it must be served online, and that must be via HTTPS, otherwise the service worker cannot be installed. That is a very reasonable, built-in security rule of the browsers that support service workers. You should not install anything you see.
 
-- The app must offer the possibility to become lists of letters to, from, or to and from any person in the list of senders and receivers.
+- Letters to/from a person: The app should display lists of senders and receivers and let the user select a person and get a list of letters to and from that person.
 
+- Letters from a date (range): The app should let the user select a single date or a date range and get lists of letters on that date or in that date range, regardless of senders and receivers.
+
+- The app should allow the user to combine selections of a person and a date or date range and display a list of letters matching those conditions.
+ 
 ### Nice to Have Features 
 
 - Push notifications: I want to enable push notifications so that users may be alerted when a letter is added to the database, without the need to sign up for an e-mail newsletter or even having to visit or reload the website/open the app.
 
 - Multilinguality. It would be nice to add a language selector and enable the user to select his preferred UI language.
+
+- The ability to save and access favourite letters and/or lists (queries) in the app.
 
 <a name="fn1">1)</a> Representational State Transfer [↩](#fnref1)
