@@ -13,11 +13,11 @@ Hans Christian Andersen is one of the worldwide best known men of his day in the
 
 The ambition of this project is to become a progressive web app serving the letters of Hans Christian Andersen in a user friendly and fast way. The features are listed below.
 
-The data source of the app is the REST<sup><a name="fnref1" href="#fn1">1</a></sup> web service at [andersen.sdu.dk/service/](http://andersen.sdu.dk/service/index_e.html). The service is a freelance project I build for the city museums of Odense, Denmark, in 2013. Its purpose is to make a migration of parts of the database of the Hans Christian Andersen Research Center possible without the need of a content freeze. The web service is focused on knowledge collections / data that are updated and extended very frequently without any end in sight: At the core [the letters](http://andersen.sdu.dk/brevbase/) (UI unfortunately only in Danish, although there are many [English letters](http://andersen.sdu.dk/brevbase/oversigt.html?brevsort=Dato&sortorder=asc&sprog=eng&start=0&limit=500)), and two other data bundles that are closely connected with the letters: [Books](http://andersen.sdu.dk/forskning/bib/), and [people](http://andersen.sdu.dk/brevbase/person.html). Both of these resources are until now (December 2017) also only available on Danish web pages.
+The data source of the app is the REST<sup><a name="fnref1" href="#fn1">1</a></sup> web service at [andersen.sdu.dk/service/](http://andersen.sdu.dk/service/index_e.html). The service is a freelance project I build for the city museums of Odense, Denmark, in 2013. Its purpose is to make a migration of parts of the database of the Hans Christian Andersen Research Center possible without the need of a content freeze. The web service is focused on knowledge collections / data that are updated and extended very frequently without any end in sight: At the core [the letters](http://andersen.sdu.dk/brevbase/) (UI unfortunately only in Danish, although there are many [English letters](http://andersen.sdu.dk/brevbase/oversigt.html?brevsort=Dato&sortorder=asc&sprog=eng&start=0&limit=500)), and two other data bundles that are closely connected with the letters: [books](http://andersen.sdu.dk/forskning/bib/), and [people](http://andersen.sdu.dk/brevbase/person.html). Both of these resources are also only available on Danish web pages (state December 2017).
 
 ## Language and UI
 
-It may seem bad to you that the university has been serving Danish-only websites for many years. Keep in mind, though, that resources were limited, and that it is a dattabase and website mainly for research and researchers. If you have that kind of interest in Hans Christian Andersen, the chances are that you master Danish, at least to some degree.
+It may look bad that the university has been serving Danish-only websites for many years. Keep in mind that resources have ben and still are limited, and that it is a database and website mainly for scholars. If you have that kind of interest in Hans Christian Andersen, the chances are that you master Danish to some degree.
 
 This app aims to offer an English UI in the first place, then Danish and/or other languages.
 
@@ -39,8 +39,10 @@ Necessary features are features, without which the demands listed as defining fe
 
 - Offline-first: The app should be build [offline-first](http://offlinefirst.org/), so that it can be accessed offline and deliver an in-app user experience instead of just being unavailable like an ordinary website when you are offline.
 
+- - SSL / secure connection. In order to offer the app as something, lay people (including most of the scholars who might like to use this thing) can use without getting the source code and run it on their own computer, it must be served online, and that must be via HTTPS, otherwise the service worker cannot be installed. That is a very reasonable, built-in security rule of the browsers that support service workers. You shouldn't install anything you see.
+
 ### Nice to Have Features 
 
-- Also, I want to enable push notifications, so that users may be alerted when a letter is added to the database, without the need to sign up for an e-mail newsletter or even having to visit or reload the website/open the app.
+- Push notifications: I want to enable push notifications so that users may be alerted when a letter is added to the database, without the need to sign up for an e-mail newsletter or even having to visit or reload the website/open the app.
 
 <a name="fn1">1)</a> Representational State Transfer [↩](#fnref1)
