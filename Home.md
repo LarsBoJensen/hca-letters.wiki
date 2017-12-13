@@ -56,6 +56,8 @@ Necessary features are features, without which the demands listed as defining fe
 
 - The ability to save and access favourite letters and/or lists (queries) in the app.
 
+- User feedback: If a user wants to send feedback or questions concerning a letter or a person in the database, it should be possible to enter a message and send it. If offline, it should be queued and sent when online. The message format is yet unknown. Maybe an e-mail.
+
 ## Tech
 
 I would like to build the app in at least two versions (for fun and for practice): One based on [React](https://reactjs.org/), and one based on [web components](https://www.webcomponents.org/) and [Polymer](https://www.polymer-project.org/), the latter version maybe using [material design](https://material.io/).
