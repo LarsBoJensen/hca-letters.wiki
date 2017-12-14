@@ -62,6 +62,8 @@ Necessary features are features, without which the demands listed as defining fe
 
 I would like to build the app in at least two versions (for fun and for practice): One based on [React](https://reactjs.org/), and one based on [web components](https://www.webcomponents.org/) and [Polymer](https://www.polymer-project.org/), the latter version maybe using [material design](https://material.io/).
 
+Also, I would like to get started with [TypeScript](https://www.typescriptlang.org/).
+
 ----------------------
 
 <a name="fn1">1)</a> Representational State Transfer [↩](#fnref1)
