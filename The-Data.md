@@ -10,3 +10,8 @@ Due to the data structure, following features are not possible. Or, they cannot 
 - All letters in a selected language, e.g. [English](http://andersen.sdu.dk/brevbase/oversigt.html?brevsort=Dato&sortorder=asc&start=0&limit=250&sprog=eng)
 - Labeling letters if they have the letter text itself (and not only the metadata) in letter lists
 - Lists of letters from selected sources or collections. Many letters are in [private collections or libraries and museums around the world](http://andersen.sdu.dk/brevbase/index.html#kilder).
+
+## Components and Composition
+
+A well, or even 'correctly' structured web service / JSON feed should map nicely to the app component structure. As I already mentioned, that is not entirely the case here. The web service does not offer one big feed containing it all, pre-structured for our app. Instead, we need to make separate calls to three different services. Only two of them are mandatory for the core features: People and letters. The third, the bibliography service, can be called, if a user want more information about referenced literature.
+
