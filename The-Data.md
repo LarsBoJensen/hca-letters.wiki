@@ -13,7 +13,7 @@ Due to the data structure, following features are not possible. Or, they cannot 
 
 ## Components and Composition
 
-A well, or even 'correctly' structured web service / JSON feed should map nicely to the app component structure. As I already mentioned, that is not entirely the case here. The web service does not offer one big feed containing it all, pre-structured for our app. Instead, we need to make separate calls to three different services. Only two of them are mandatory for the core features: People and letters. The third, the bibliography service, can be called, if a user want more information about referenced literature.
+A well, or even 'correctly' structured web service / JSON feed should map nicely and directly to the app component structure. As I already mentioned, that is not entirely the case here. The web service does not offer one big feed containing it all, pre-structured for our app. Instead, we need to make separate calls to three different services. Only two of them are mandatory for the core features: People and letters. The third, the bibliography service, can be called, if a user want more information about referenced literature.
 
 I may upload a picture of the design mock later. For now, I will just (it is one step farther on the way to salvation/understanding and describing the structure, though) depict the tree structure with an unordered list. At this step, I will not go too much into detail with the widget features (promising too much too early).
 
@@ -22,8 +22,8 @@ I may upload a picture of the design mock later. For now, I will just (it is one
     - Person
     - Date/time
     - ID
-  - List of letters
-    - Headings (possibly functional, offering options to sort the list)
+  - Table of letters
+    - Headings (possibly functional, offering options to sort the table)
     - Letter row
       - Sender
       - Receiver
@@ -39,7 +39,7 @@ That's it.
 
 The user input Person is named Person, because the web service only offers the possibility to get letters to and from a person. It is not possible to select two people and get their correspondence. Selecting any other person than the main character, Hans Christian Andersen, and getting all letters to and from that person is very useful, as you will see, and the simplicity of the input is nice.
 
-Date/time is a field with surprises, because the data aren't so coherent and predictable as you might expect from any example data. In real life, there are often exceptions. In this context, the date of the individual is not known in every case. These data come from old handwritten letters, mostly in some sort of blackletter, often written in more than one direction and all the way to the margins, because paper was expensive in the day. Sometimes, there is a date on the letter, and sometimes is is legible. Sometimes, we only know the year, in other cases only the day or month. In many cases, scholars have had to reconstruct past events and argument in order to argument for a certain dating of a letter (yes, that is one sense of the word dating). The web service API supports fetching lists og letters with uncertain parts of the date, or lists of letters from a period of time (a month or a year). The latter is done by omitting the day and or month. The format is `YYYY-MM-DD`, so a list of letters from 1850 would be fetched at `http://andersen.sdu.dk/service/letters/date/1850`. Add month (`-12` for December) in order to get letters from a certain month. In order to get a list only with uncertainly dated letters, you should not omit the year, month or day, but put use noughts in their respective slots, e.g. from September in unknown years: `http://andersen.sdu.dk/service/letters/date/0000-09`. All of this is documented at [http://andersen.sdu.dk/service/index_e.html](http://andersen.sdu.dk/service/index_e.html).
+Date/time is a field with surprises, because the data aren't so coherent and predictable as you might expect from any example data. In real life, there are often exceptions. In this context, the date of the individual is not known in every case. These data come from old handwritten letters, mostly in some sort of blackletter, often written in more than one direction and all the way to the margins, because paper was expensive in the day. Sometimes, there is a date on the letter, and sometimes is is legible. Sometimes, we only know the year, in other cases only the day or month. In many cases, scholars have had to reconstruct past events and argument in order to argument for a certain dating of a letter (yes, that is one sense of the word dating). The web service API supports fetching lists of letters with uncertain parts of the date, or lists of letters from a period of time (a month or a year). The latter is done by omitting the day and or month. The format is `YYYY-MM-DD`, so a list of letters from 1850 would be fetched at `http://andersen.sdu.dk/service/letters/date/1850`. Add month (`-12` for December) in order to get letters from a certain month. In order to get a list only with uncertainly dated letters, you should not omit the year, month or day, but put use noughts in their respective slots, e.g. from September in unknown years: `http://andersen.sdu.dk/service/letters/date/0000-09`. All of this is documented at [http://andersen.sdu.dk/service/index_e.html](http://andersen.sdu.dk/service/index_e.html).
 
 ID; The letters have ID's and can be reached under simple URL's. You may also enter an ID in an input field at the website in order to get the letter. The ID's have found their way into references in printed literature, and an app should offer the option of entering an ID and get a letter back.
 
