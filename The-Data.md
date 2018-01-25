@@ -29,7 +29,7 @@ I may upload a picture of the design mock later. For now, I will just (it is one
       - Receiver
       - Date
   - Letter
-    - Header with sender, receiver, date and language of the letter. Only the language is not redundant (repeating a Letter row), and language should rather be output as a `lang`-attribute on the letter content element. All in all, I don't think there will be a header.
+    - Header with sender, receiver and date. The language of the letter will just be set as a `lang` attribute on the element, improving the app experience for people using screen readers.
     - Content of the letter (text).
     - Metadata: Notes on the source, references to alternative sources, and to secondary literature.
 
@@ -45,8 +45,10 @@ ID; The letters have ID's and can be reached under simple URL's. You may also en
 
 The List of letters is a core feature of the web service and the website, and the web service matches the Letter rows very nicely.
 
-The names of the Sender and the Receiver are part of the JSON of the lists of letters, so maybe these field must not be separate components, but it should be possible to click a name in order to get more details about a person. In that case, they must be fetched with a service call.
+The content of a letter header repeats that of a letter row. That may seem redundant at first sight (and it did to me), but the UI of the element is not. A letter row acts as one single element that can be clicked in order to display the letter it references. In a letter header, the Person elements can be clicked individually in order to display more information about that person. The letter header must be able to handle cases with multiple or missing senders and receivers.
 
-The date must only be transformed from the `YYYY-MM-DD` format into a nicer format.
+The names of the Sender and the Receiver are part of the JSON of the lists of letters, so maybe these fields must not be separate components, but it should be possible to click a name in order to get more details about a person. In that case, they must be fetched with a web service call.
+
+The date must be transformed from the `YYYY-MM-DD` format into a nicer format, and it must be able to handle invalid dates; The date format has been hacked in order to be able to represent unknown data with naughts (year, month and/or day). Examples: 0000-12-24 for Dec 24 in an unknown year, 1827-08-00 for an unknown date in 1827. Some letters have no date at all.
 
 Metadata; Other sources of a letter may be original manuscripts or scanned in images in other (offline) collections. The literature references is a collection of ID's that refer to an online bibliography which can be called in the aforementioned third web service in order to get detailed information.
