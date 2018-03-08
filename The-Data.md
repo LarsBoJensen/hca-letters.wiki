@@ -18,6 +18,7 @@ A well, or even 'correctly' structured web service / JSON feed should map nicely
 I may upload a picture of the design mock later. For now, I will just (it is one step farther on the way to salvation/understanding and describing the structure, though) depict the tree structure with an unordered list. At this step, I will not go too much into detail with the widget features (promising too much too early).
 
 - Page / the app
+  - The fetcher of people and letters.
   - User input
     - Person
     - Date/time
@@ -34,6 +35,7 @@ I may upload a picture of the design mock later. For now, I will just (it is one
     - Metadata: Notes on the source, references to alternative sources, and to secondary literature.
 
 That's it.
+
 
 ### (More) Notes on the Components:
 
