@@ -8,7 +8,7 @@ I might add [Redux](https://redux.js.org/) to the project in order to handle app
 
 The app should have tests, and the individual components should have tests.
 
-The components should not have undeclared dependencies. I am referring to CSS. I should most probably be using [CSS modules](https://github.com/css-modules/css-modules).
+The components should not have undeclared dependencies. I am referring to CSS. All the components are using one global stylesheet that is referenced in the app component. I should most probably be using [CSS modules](https://github.com/css-modules/css-modules).
 
 ## Feats and flops of release 1.1.0
 
@@ -20,7 +20,7 @@ The app has in its first release (1.1.0) most of the planned basic functionality
 
 ## What's missing?
 
-Individual letters are displayed when loading the app with the letter ID in the URL parameters (`letter`{letter ID}). The same should be happening with persons and date parameters. I want to add that functionality, so that you may share states by sharing the URL, just like with a good old regular web page.
+Individual letters are displayed when loading the app with the letter ID in the URL parameters (`letter`{letter ID}). The same should be happening with persons and date parameters. I want to add that functionality, so that you may share states by sharing the URL, just like you would a good old regular web page.
 
 The fields are all native HTML5 input elements. It's all working, but with almost 2,000 persons in the select field, you would want to be able to enter text in the field and filter the options down to the personn, you are looking for. I plan to implement the [React Select component](https://github.com/JedWatson/react-select) to achieve that.
 
