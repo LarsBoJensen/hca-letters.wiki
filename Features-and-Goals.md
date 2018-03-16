@@ -10,9 +10,9 @@
 
 - The components should not have undeclared dependencies. I am referring to CSS. All the components are using one global stylesheet that is referenced in the app component. I should most probably be using [CSS modules](https://github.com/css-modules/css-modules).
 
-## Feats and flops of release 1.1.0
+## Feats and flops of release 1.2.0
 
-The app has in its first release (1.1.0) most of the planned basic functionality:
+The app has most of the planned basic functionality:
 
 - You can select a person or enter a date to get a list of letters. If you click a letter in such a list, the letter opens. It stays there, until you select another letter.
 - If you happen to know the ID of a letter, you may enter it, hit a button and get that letter.
