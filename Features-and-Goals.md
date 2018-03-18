@@ -10,7 +10,7 @@
 
 - The components should not have undeclared dependencies. I am referring to CSS. All the components are using one global stylesheet that is referenced in the app component. I should most probably be using [CSS modules](https://github.com/css-modules/css-modules).
 
-## Feats and flops of release 1.3.0
+## Feats and flops of release 1.4.0
 
 The app has most of the planned basic functionality:
 
