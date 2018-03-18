@@ -18,10 +18,10 @@ The app has most of the planned basic functionality:
 - If you happen to know the ID of a letter, you may enter it, hit a button and get that letter.
 - The state of the app is pushed into the URL without reloading the page, using the HTML5 history API. And the app state mirrors the URL, meaning that you can share a link that will open the app in a certain state (a selection of person, date and/or letter).
 
-### What's missing?
+### What's (seemingly) missing?
 
 1. The persons are being fetched on component mount in the SelectPerson component. When the app is being published in a production version, I will see if I can add the list of persons to the client cache API. And then add a way to update that list.
 
-2. The names of senders and receivers are being displayed in the letter list and in the letter component. The rendering of the individual letter can handle missing as well as multiple senders and receivers. The letter list ignores multiple persons and only lists the first of multiple senders and/or receivers. It is not a very important feature, as it does not influence the filtering itself. If a person is registered as sender or receiver of a letter, the letter will be listed when someone selects that person with the person selector. And all senders and receivers of a letter will be displayed when you open a letter. In the letter list, however, a letter may appear to not have a selected person as sender or receiver. Listing them all is a bit much in a table row. A visual indicator that signals multiple persons would be a viable solution.
+2. The names of senders and receivers are being displayed in the letter list and in the letter component. The rendering of the individual letter can handle missing as well as multiple senders and receivers. The letter list ignores multiple persons and only lists the first of multiple senders and/or receivers. Getting that information into the letter list rows can only be done with an individual web service call for every individual row, so I am not going to implement that.
 
-3. One feature that was among the planned features in the first release is completely missing. You cannot get more information about a person that is listed as sender or receiver. There is no link, no pop-up or click function. The feature calls for another feature that I would like to add and that concerns the layout: I would like to display some elements as animated layovers instead of just displaying everything down the page.
+3. Drawers instead of everything flat down the page. A better, more app-like UI is being planned.
